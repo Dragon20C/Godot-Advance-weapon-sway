@@ -1,0 +1,1 @@
+Usage : Simply add a random node3D into your scene and add the sway_module.gd script to it and then you need to add another node3D as a parent to your weapon this is the node that will be doing the sway rotation.
